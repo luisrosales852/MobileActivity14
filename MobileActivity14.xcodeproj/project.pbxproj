@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A029EDCB30C08CCD009FBD6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A029EDB530C08CCC009FBD6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A029EDBC30C08CCC009FBD6B;
+			remoteInfo = MobileActivity14;
+		};
+		A029EDD530C08CCD009FBD6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A029EDB530C08CCC009FBD6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A029EDBC30C08CCC009FBD6B;
+			remoteInfo = MobileActivity14;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A029EDBD30C08CCC009FBD6B /* MobileActivity14.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobileActivity14.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A029EDCA30C08CCD009FBD6B /* MobileActivity14Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileActivity14Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A029EDD430C08CCD009FBD6B /* MobileActivity14UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileActivity14UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A029EDBF30C08CCC009FBD6B /* MobileActivity14 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MobileActivity14;
+			sourceTree = "<group>";
+		};
+		A029EDCD30C08CCD009FBD6B /* MobileActivity14Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MobileActivity14Tests;
+			sourceTree = "<group>";
+		};
+		A029EDD730C08CCD009FBD6B /* MobileActivity14UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MobileActivity14UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A029EDBA30C08CCC009FBD6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		A029EDC730C08CCD009FBD6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		A029EDD130C08CCD009FBD6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A029EDB430C08CCC009FBD6B = {
+			isa = PBXGroup;
+			children = (
+				A029EDBF30C08CCC009FBD6B /* MobileActivity14 */,
+				A029EDCD30C08CCD009FBD6B /* MobileActivity14Tests */,
+				A029EDD730C08CCD009FBD6B /* MobileActivity14UITests */,
+				A029EDBE30C08CCC009FBD6B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A029EDBE30C08CCC009FBD6B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A029EDBD30C08CCC009FBD6B /* MobileActivity14.app */,
+				A029EDCA30C08CCD009FBD6B /* MobileActivity14Tests.xctest */,
+				A029EDD430C08CCD009FBD6B /* MobileActivity14UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A029EDBC30C08CCC009FBD6B /* MobileActivity14 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A029EDDC30C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14" */;
+			buildPhases = (
+				A029EDB930C08CCC009FBD6B /* Sources */,
+				A029EDBA30C08CCC009FBD6B /* Frameworks */,
+				A029EDBB30C08CCC009FBD6B /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				A029EDBF30C08CCC009FBD6B /* MobileActivity14 */,
+			);
+			name = MobileActivity14;
+			productName = MobileActivity14;
+			productReference = A029EDBD30C08CCC009FBD6B /* MobileActivity14.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A029EDC930C08CCD009FBD6B /* MobileActivity14Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A029EDDF30C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14Tests" */;
+			buildPhases = (
+				A029EDC630C08CCD009FBD6B /* Sources */,
+				A029EDC730C08CCD009FBD6B /* Frameworks */,
+				A029EDC830C08CCD009FBD6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A029EDCC30C08CCD009FBD6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A029EDCD30C08CCD009FBD6B /* MobileActivity14Tests */,
+			);
+			name = MobileActivity14Tests;
+			productName = MobileActivity14Tests;
+			productReference = A029EDCA30C08CCD009FBD6B /* MobileActivity14Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A029EDD330C08CCD009FBD6B /* MobileActivity14UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A029EDE230C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14UITests" */;
+			buildPhases = (
+				A029EDD030C08CCD009FBD6B /* Sources */,
+				A029EDD130C08CCD009FBD6B /* Frameworks */,
+				A029EDD230C08CCD009FBD6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A029EDD630C08CCD009FBD6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A029EDD730C08CCD009FBD6B /* MobileActivity14UITests */,
+			);
+			name = MobileActivity14UITests;
+			productName = MobileActivity14UITests;
+			productReference = A029EDD430C08CCD009FBD6B /* MobileActivity14UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A029EDB530C08CCC009FBD6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A029EDBC30C08CCC009FBD6B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A029EDC930C08CCD009FBD6B = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A029EDBC30C08CCC009FBD6B;
+					};
+					A029EDD330C08CCD009FBD6B = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A029EDBC30C08CCC009FBD6B;
+					};
+				};
+			};
+			buildConfigurationList = A029EDB830C08CCC009FBD6B /* Build configuration list for PBXProject "MobileActivity14" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A029EDB430C08CCC009FBD6B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A029EDBE30C08CCC009FBD6B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A029EDBC30C08CCC009FBD6B /* MobileActivity14 */,
+				A029EDC930C08CCD009FBD6B /* MobileActivity14Tests */,
+				A029EDD330C08CCD009FBD6B /* MobileActivity14UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A029EDBB30C08CCC009FBD6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A029EDC830C08CCD009FBD6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A029EDD230C08CCD009FBD6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A029EDB930C08CCC009FBD6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A029EDC630C08CCD009FBD6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A029EDD030C08CCD009FBD6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A029EDCC30C08CCD009FBD6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A029EDBC30C08CCC009FBD6B /* MobileActivity14 */;
+			targetProxy = A029EDCB30C08CCD009FBD6B /* PBXContainerItemProxy */;
+		};
+		A029EDD630C08CCD009FBD6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A029EDBC30C08CCC009FBD6B /* MobileActivity14 */;
+			targetProxy = A029EDD530C08CCD009FBD6B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A029EDDA30C08CCD009FBD6B /* Debug configuration for PBXProject "MobileActivity14" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A029EDDB30C08CCD009FBD6B /* Release configuration for PBXProject "MobileActivity14" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A029EDDD30C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A029EDDE30C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A029EDE030C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14Tests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileActivity14.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MobileActivity14";
+			};
+			name = Debug;
+		};
+		A029EDE130C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14Tests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileActivity14.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MobileActivity14";
+			};
+			name = Release;
+		};
+		A029EDE330C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14UITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileActivity14;
+			};
+			name = Debug;
+		};
+		A029EDE430C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14UITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WY36GU57Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Luis.MobileActivity14UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileActivity14;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A029EDB830C08CCC009FBD6B /* Build configuration list for PBXProject "MobileActivity14" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A029EDDA30C08CCD009FBD6B /* Debug configuration for PBXProject "MobileActivity14" */,
+				A029EDDB30C08CCD009FBD6B /* Release configuration for PBXProject "MobileActivity14" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A029EDDC30C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A029EDDD30C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14" */,
+				A029EDDE30C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A029EDDF30C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A029EDE030C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14Tests" */,
+				A029EDE130C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14Tests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A029EDE230C08CCD009FBD6B /* Build configuration list for PBXNativeTarget "MobileActivity14UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A029EDE330C08CCD009FBD6B /* Debug configuration for PBXNativeTarget "MobileActivity14UITests" */,
+				A029EDE430C08CCD009FBD6B /* Release configuration for PBXNativeTarget "MobileActivity14UITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A029EDB530C08CCC009FBD6B /* Project object */;
+	validationLevel = 1;
+}
