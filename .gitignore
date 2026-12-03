@@ -1,0 +1,14 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+
+# Secrets: never commit these
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
